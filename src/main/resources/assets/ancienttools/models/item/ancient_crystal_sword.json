@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "ancienttools:item/ancient_crystal_sword"
+  }
+}

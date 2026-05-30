@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "combat",
+  "pattern": [
+    "CCC",
+    "C C",
+    "C C"
+  ],
+  "key": {
+    "C": {
+      "item": "ancienttools:ancient_crystal"
+    }
+  },
+  "result": {
+    "item": "ancienttools:ancient_crystal_leggings"
+  }
+}

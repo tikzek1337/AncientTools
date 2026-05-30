@@ -1,0 +1,19 @@
+{
+  "itemGroup.ancienttools.ancient_tools": "Ancient Tools",
+  "item.ancienttools.ancient_crystal": "Ancient Crystal",
+  "block.ancienttools.ancient_crystal_ore": "Ancient Crystal Ore",
+  "block.ancienttools.deepslate_ancient_crystal_ore": "Deepslate Ancient Crystal Ore",
+  "item.ancienttools.ancient_crystal_sword": "Ancient Crystal Sword",
+  "item.ancienttools.ancient_crystal_pickaxe": "Ancient Crystal Pickaxe",
+  "item.ancienttools.ancient_crystal_axe": "Ancient Crystal Axe",
+  "item.ancienttools.ancient_crystal_shovel": "Ancient Crystal Shovel",
+  "item.ancienttools.ancient_crystal_hoe": "Ancient Crystal Hoe",
+  "item.ancienttools.ancient_crystal_helmet": "Ancient Crystal Helmet",
+  "item.ancienttools.ancient_crystal_chestplate": "Ancient Crystal Chestplate",
+  "item.ancienttools.ancient_crystal_leggings": "Ancient Crystal Leggings",
+  "item.ancienttools.ancient_crystal_boots": "Ancient Crystal Boots",
+  "entity.ancienttools.crystal_crawler": "Crystal Crawler",
+  "entity.ancienttools.ancient_miner": "Ancient Miner",
+  "item.ancienttools.crystal_crawler_spawn_egg": "Crystal Crawler Spawn Egg",
+  "item.ancienttools.ancient_miner_spawn_egg": "Ancient Miner Spawn Egg"
+}

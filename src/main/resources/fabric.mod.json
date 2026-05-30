@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "ancienttools",
+  "version": "${version}",
+  "name": "Ancient Tools",
+  "description": "Adds ancient crystal ore, tools, armor, world generation, and rare ruins.",
+  "authors": [
+    "tikzekedits",
+    "Devin"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/ancienttools/textures/item/ancient_crystal.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.ancienttools.AncientToolsMod"
+    ],
+    "client": [
+      "com.example.ancienttools.AncientToolsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}

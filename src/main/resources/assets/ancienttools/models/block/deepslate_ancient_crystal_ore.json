@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "ancienttools:block/deepslate_ancient_crystal_ore"
+  }
+}

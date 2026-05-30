@@ -1,0 +1,19 @@
+{
+  "itemGroup.ancienttools.ancient_tools": "Древние инструменты",
+  "item.ancienttools.ancient_crystal": "Древний кристалл",
+  "block.ancienttools.ancient_crystal_ore": "Древняя кристальная руда",
+  "block.ancienttools.deepslate_ancient_crystal_ore": "Глубинная древняя кристальная руда",
+  "item.ancienttools.ancient_crystal_sword": "Древний кристальный меч",
+  "item.ancienttools.ancient_crystal_pickaxe": "Древняя кристальная кирка",
+  "item.ancienttools.ancient_crystal_axe": "Древний кристальный топор",
+  "item.ancienttools.ancient_crystal_shovel": "Древняя кристальная лопата",
+  "item.ancienttools.ancient_crystal_hoe": "Древняя кристальная мотыга",
+  "item.ancienttools.ancient_crystal_helmet": "Древний кристальный шлем",
+  "item.ancienttools.ancient_crystal_chestplate": "Древний кристальный нагрудник",
+  "item.ancienttools.ancient_crystal_leggings": "Древние кристальные поножи",
+  "item.ancienttools.ancient_crystal_boots": "Древние кристальные ботинки",
+  "entity.ancienttools.crystal_crawler": "Кристальный ползун",
+  "entity.ancienttools.ancient_miner": "Древний шахтёр",
+  "item.ancienttools.crystal_crawler_spawn_egg": "Яйцо призыва кристального ползуна",
+  "item.ancienttools.ancient_miner_spawn_egg": "Яйцо призыва древнего шахтёра"
+}
