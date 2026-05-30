@@ -37,8 +37,8 @@ public class ModItems {
             new ArmorItem(ModArmorMaterials.ANCIENT_CRYSTAL, ArmorItem.Type.LEGGINGS, new Item.Settings()));
     public static final Item ANCIENT_CRYSTAL_BOOTS = registerItem("ancient_crystal_boots",
             new ArmorItem(ModArmorMaterials.ANCIENT_CRYSTAL, ArmorItem.Type.BOOTS, new Item.Settings()));
-    public static final Item CRYSTAL_CRAWLER_SPAWN_EGG = registerItem("crystal_crawler_spawn_egg",
-            new SpawnEggItem(ModEntities.CRYSTAL_CRAWLER, 0x35546d, 0x6fe6f2, new Item.Settings()));
+    public static final Item ANCIENT_SKELETON_SPAWN_EGG = registerItem("ancient_skeleton_spawn_egg",
+            new SpawnEggItem(ModEntities.ANCIENT_SKELETON, 0x6b6a63, 0x5fd3e5, new Item.Settings()));
     public static final Item ANCIENT_MINER_SPAWN_EGG = registerItem("ancient_miner_spawn_egg",
             new SpawnEggItem(ModEntities.ANCIENT_MINER, 0x4f504d, 0x5fd3e5, new Item.Settings()));
 

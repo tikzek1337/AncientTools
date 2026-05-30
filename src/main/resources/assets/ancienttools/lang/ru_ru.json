@@ -1,6 +1,6 @@
 {
   "itemGroup.ancienttools.ancient_tools": "Древние инструменты",
-  "item.ancienttools.ancient_crystal": "Древний кристалл",
+  "item.ancienttools.ancient_crystal": "Древний кристальный слиток",
   "block.ancienttools.ancient_crystal_ore": "Древняя кристальная руда",
   "block.ancienttools.deepslate_ancient_crystal_ore": "Глубинная древняя кристальная руда",
   "item.ancienttools.ancient_crystal_sword": "Древний кристальный меч",
@@ -12,8 +12,8 @@
   "item.ancienttools.ancient_crystal_chestplate": "Древний кристальный нагрудник",
   "item.ancienttools.ancient_crystal_leggings": "Древние кристальные поножи",
   "item.ancienttools.ancient_crystal_boots": "Древние кристальные ботинки",
-  "entity.ancienttools.crystal_crawler": "Кристальный ползун",
   "entity.ancienttools.ancient_miner": "Древний шахтёр",
-  "item.ancienttools.crystal_crawler_spawn_egg": "Яйцо призыва кристального ползуна",
-  "item.ancienttools.ancient_miner_spawn_egg": "Яйцо призыва древнего шахтёра"
+  "item.ancienttools.ancient_miner_spawn_egg": "Яйцо призыва древнего шахтёра",
+  "entity.ancienttools.ancient_skeleton": "Древний скелет",
+  "item.ancienttools.ancient_skeleton_spawn_egg": "Яйцо призыва древнего скелета"
 }

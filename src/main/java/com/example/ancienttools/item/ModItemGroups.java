@@ -30,7 +30,7 @@ public class ModItemGroups {
                         entries.add(ModItems.ANCIENT_CRYSTAL_CHESTPLATE);
                         entries.add(ModItems.ANCIENT_CRYSTAL_LEGGINGS);
                         entries.add(ModItems.ANCIENT_CRYSTAL_BOOTS);
-                        entries.add(ModItems.CRYSTAL_CRAWLER_SPAWN_EGG);
+                        entries.add(ModItems.ANCIENT_SKELETON_SPAWN_EGG);
                         entries.add(ModItems.ANCIENT_MINER_SPAWN_EGG);
                     })
                     .build());

@@ -85,14 +85,14 @@ public class AncientMineFeature extends Feature<DefaultFeatureConfig> {
         set(world, chestPos, Blocks.CHEST.getDefaultState());
         BlockEntity blockEntity = world.getBlockEntity(chestPos);
         if (blockEntity instanceof ChestBlockEntity chestBlockEntity) {
-            chestBlockEntity.setLootTable(new Identifier("ancienttools", "chests/ancient_ruins"), random.nextLong());
+            chestBlockEntity.setLootTable(new Identifier("ancienttools", "chests/ancient_mine"), random.nextLong());
         }
 
-        spawnMob(world, center.add(-2, 0, 0), ModEntities.CRYSTAL_CRAWLER.create(world.toServerWorld()));
-        spawnMob(world, center.add(2, 0, 1), ModEntities.CRYSTAL_CRAWLER.create(world.toServerWorld()));
-        if (random.nextBoolean()) {
-            spawnMob(world, center.add(0, 0, -1), ModEntities.ANCIENT_MINER.create(world.toServerWorld()));
-        }
+        spawnMob(world, center.add(-2, 0, 0), ModEntities.ANCIENT_SKELETON.create(world.toServerWorld()));
+        spawnMob(world, center.add(2, 0, 1), ModEntities.ANCIENT_MINER.create(world.toServerWorld()));
+        spawnMob(world, center.add(0, 0, -1), random.nextBoolean()
+                ? ModEntities.ANCIENT_SKELETON.create(world.toServerWorld())
+                : ModEntities.ANCIENT_MINER.create(world.toServerWorld()));
 
         return true;
     }
